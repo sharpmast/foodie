@@ -1,0 +1,675 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+		<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+		<link rel="shortcut icon" href="./assets/img/Logo.svg">
+		<title>WEEKEND</title>
+		<script type="module" crossorigin="" src="./js/index.min.js?v=1784290883990"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/index.min.css?v=1784290883990">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header class="header">
+				<div class="header__container">
+					<a href="#" class="header__logo">
+						<img src="data:image/png;base64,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" alt="logo">
+					</a>
+					<nav class="header__menu menu">
+						<ul class="header__list menu__list">
+							<li>
+								<a class="menu__link" href="#">Home</a>
+							</li>
+							<li>
+								<a class="menu__link" href="#">Our Menu</a>
+							</li>
+							<li>
+								<a class="menu__link" href="#">Foods</a>
+							</li>
+							<li>
+								<a class="menu__link" href="#">About us</a>
+							</li>
+							<li>
+								<a class="menu__link" href="#">Contact us</a>
+							</li>
+						</ul>
+					</nav>
+					<div class="header__buttons">
+						<button class="header__btn">Login</button>
+					</div>
+					<div class="menu__icon">
+						<span></span>
+					</div>
+				</div>
+			</header>
+			<div class="overlay"></div>
+			<main class="page-home">
+				<section class="hero">
+					<div class="hero__container">
+						<div class="hero__items">
+							<div class="hero__text">
+								<h1 class="hero__title">
+									Desire
+									<span>Food</span>
+									<br>
+									for Your Taste
+								</h1>
+								<div class="hero__subtitle">
+									<p>
+										Food is what we eat to stay alive and healthy. It comes in many different forms and flavors,
+                            from fruits and vegetables to meats and grains.
+									</p>
+								</div>
+								<div class="hero__buttons">
+									<button class="hero__btn button--red">Order Now</button>
+								</div>
+							</div>
+							<div class="hero__image">
+								<div class="hero__img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/hero-img-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/hero-img-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/hero-img.webp">
+									</picture>
+								</div>
+								<div class="hero__image-items">
+									<div class="hero__image-item hero__item1">
+										<div class="hero__image-icon">
+											<img src="data:image/svg+xml,%3csvg%20width='49'%20height='49'%20viewBox='0%200%2049%2049'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%20xmlns:xlink='http://www.w3.org/1999/xlink'%3e%3crect%20width='49'%20height='49'%20fill='url(%23pattern0_2011_316)'/%3e%3cdefs%3e%3cpattern%20id='pattern0_2011_316'%20patternContentUnits='objectBoundingBox'%20width='1'%20height='1'%3e%3cuse%20xlink:href='%23image0_2011_316'%20transform='scale(0.01)'/%3e%3c/pattern%3e%3cimage%20id='image0_2011_316'%20width='100'%20height='100'%20preserveAspectRatio='none'%20xlink:href='data:image/png;base64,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'/%3e%3c/defs%3e%3c/svg%3e" alt="Image">
+										</div>
+										<div class="hero__image-text">
+											<div class="hero__image-title">Delivery</div>
+											<div class="hero__image-text">in 30 mint</div>
+										</div>
+									</div>
+									<div class="hero__image-item hero__item2">
+										<div class="hero__image-icon">
+											<img src="./assets/img/hero-item2.svg" alt="Image">
+										</div>
+										<div class="hero__image-text">
+											<div class="hero__image-title">Location</div>
+											<div class="hero__image-text">at destination</div>
+										</div>
+									</div>
+									<div class="hero__image-item hero__item3">
+										<div class="hero__image-icon hero__image-icon--avatar">
+											<picture>
+												<source media="(max-width: 600px)" srcset="./assets/img/hero-item3-600.webp" type="image/webp">
+												<source media="(max-width: 1200px)" srcset="./assets/img/hero-item3-1200.webp" type="image/webp">
+												<img alt="Image" src="./assets/img/hero-item3.webp">
+											</picture>
+										</div>
+										<div class="hero__image-text">
+											<div class="hero__image-title">Ali Ahmad</div>
+											<div class="hero__image-text hero__image-text--avatar">
+												<p class="hero--icon-star">
+													<span>4.5</span>
+												</p>
+												<p class="hero--icon-heart">
+													<img src="data:image/svg+xml,%3csvg%20width='16'%20height='15'%20viewBox='0%200%2016%2015'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20fill-rule='evenodd'%20clip-rule='evenodd'%20d='M7.99978%201.31405C12.4378%20-3.24795%2023.5338%204.73505%207.99978%2015.0001C-7.53422%204.73605%203.56178%20-3.24795%207.99978%201.31405Z'%20fill='%23F03328'/%3e%3c/svg%3e" alt="Image">
+													<span>1k
+                                            Likes</span>
+												</p>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="hero__footer">
+							<div class="hero__card">
+								<div class="hero__card-img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card-hero1-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card-hero1-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card-hero1.webp">
+									</picture>
+								</div>
+								<div class="hero__card-title">Quality Food</div>
+								<div class="hero__card-text">
+									<p>Contrary to popular belief, Lorem Ipsum is not simply random text</p>
+								</div>
+								<a href="#" class="hero__card-link">Learn More</a>
+							</div>
+							<div class="hero__card">
+								<div class="hero__card-img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card-hero2-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card-hero2-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card-hero2.webp">
+									</picture>
+								</div>
+								<div class="hero__card-title">Quality Food</div>
+								<div class="hero__card-text">
+									<p>Contrary to popular belief, Lorem Ipsum is not simply random text</p>
+								</div>
+								<a href="#" class="hero__card-link">Learn More</a>
+							</div>
+							<div class="hero__card">
+								<div class="hero__card-img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card-hero3-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card-hero3-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card-hero3.webp">
+									</picture>
+								</div>
+								<div class="hero__card-title">Quality Food</div>
+								<div class="hero__card-text">
+									<p>Contrary to popular belief, Lorem Ipsum is not simply random text</p>
+								</div>
+								<a href="#" class="hero__card-link">Learn More</a>
+							</div>
+							<div class="hero__card">
+								<div class="hero__card-img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card-hero4-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card-hero4-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card-hero4.webp">
+									</picture>
+								</div>
+								<div class="hero__card-title">Quality Food</div>
+								<div class="hero__card-text">
+									<p>Contrary to popular belief, Lorem Ipsum is not simply random text</p>
+								</div>
+								<a href="#" class="hero__card-link">Learn More</a>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="choose">
+					<div class="choose__container">
+						<div class="choose__img">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/chose-img-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/chose-img-1200.webp" type="image/webp">
+								<img alt="Image" src="./assets/img/chose-img.webp">
+							</picture>
+						</div>
+						<div class="choose__text">
+							<h2 class="choose__title title">Why People Choose us?</h2>
+							<div class="choose__items">
+								<div class="choose__item">
+									<div class="choose__item-icon">
+										<img src="./assets/img/chose1.svg" alt="Image">
+									</div>
+									<div class="choose__item-text">
+										<div class="choose__item-title">Convenient and Reliable</div>
+										<div class="choose__item-subtitle">
+											<p>
+												Whether you dine in, take out, or order delivery, our service is convenient, fast,
+                                    and reliable, making mealtime hassle-free.
+											</p>
+										</div>
+									</div>
+								</div>
+								<div class="choose__item">
+									<div class="choose__item-icon">
+										<img src="./assets/img/chose2.svg" alt="Image">
+									</div>
+									<div class="choose__item-text">
+										<div class="choose__item-title">Variety of Options</div>
+										<div class="choose__item-subtitle">
+											<p>
+												From hearty meals to light snacks, we offer a wide range of options to suit every
+                                    taste and craving.
+											</p>
+										</div>
+									</div>
+								</div>
+								<div class="choose__item">
+									<div class="choose__item-icon">
+										<img src="./assets/img/chose3.svg" alt="Image">
+									</div>
+									<div class="choose__item-text">
+										<div class="choose__item-title">Eat Burger</div>
+										<div class="choose__item-subtitle">
+											<p>
+												Our burgers are grilled to perfection, with juicy patties and flavorful toppings
+                                    that make every bite a delicious experience.
+											</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section class="dishes">
+					<div class="dishes__container">
+						<h2 class="dishes__title title">Our best Seller Dishes🔥🔥</h2>
+						<div class="dishes__subtitle subtitle">
+							<p>
+								Our fresh garden salad is a light and refreshing option. It features a mix of crisp lettuce, juicy
+                    tomatoe all tossed in your choice of dressing.
+							</p>
+						</div>
+						<div class="dishes__cards">
+							<div class="dishes__card">
+								<div class="dishes__card-img __img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card1-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card1-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card1.webp">
+									</picture>
+								</div>
+								<div class="dishes__card-title">
+									<p>Breakfast Food</p>
+									<button class="dishes__card-btn button--red">Buy Now</button>
+								</div>
+								<div class="dishes__card-raitings">
+									<div class="dishes__card-stars">
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+									</div>
+									<div class="dishes__card-price">$230</div>
+								</div>
+							</div>
+							<div class="dishes__card">
+								<div class="dishes__card-img __img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card2-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card2-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card2.webp">
+									</picture>
+								</div>
+								<div class="dishes__card-title">
+									<p>Health Breakfast</p>
+									<button class="dishes__card-btn button--red">Buy Now</button>
+								</div>
+								<div class="dishes__card-raitings">
+									<div class="dishes__card-stars">
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+									</div>
+									<div class="dishes__card-price">$230</div>
+								</div>
+							</div>
+							<div class="dishes__card">
+								<div class="dishes__card-img __img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card3-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card3-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card3.webp">
+									</picture>
+								</div>
+								<div class="dishes__card-title">
+									<p>Breakfast Food</p>
+									<button class="dishes__card-btn button--red">Buy Now</button>
+								</div>
+								<div class="dishes__card-raitings">
+									<div class="dishes__card-stars">
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+									</div>
+									<div class="dishes__card-price">$230</div>
+								</div>
+							</div>
+							<div class="dishes__card">
+								<div class="dishes__card-img __img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card4-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card4-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card4.webp">
+									</picture>
+								</div>
+								<div class="dishes__card-title">
+									<p>Breakfast Food</p>
+									<button class="dishes__card-btn button--red">Buy Now</button>
+								</div>
+								<div class="dishes__card-raitings">
+									<div class="dishes__card-stars">
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+									</div>
+									<div class="dishes__card-price">$230</div>
+								</div>
+							</div>
+							<div class="dishes__card">
+								<div class="dishes__card-img __img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card5-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card5-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card5.webp">
+									</picture>
+								</div>
+								<div class="dishes__card-title">
+									<p>Breakfast Food</p>
+									<button class="dishes__card-btn button--red">Buy Now</button>
+								</div>
+								<div class="dishes__card-raitings">
+									<div class="dishes__card-stars">
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+									</div>
+									<div class="dishes__card-price">$230</div>
+								</div>
+							</div>
+							<div class="dishes__card">
+								<div class="dishes__card-img __img">
+									<picture>
+										<source media="(max-width: 600px)" srcset="./assets/img/card6-600.webp" type="image/webp">
+										<source media="(max-width: 1200px)" srcset="./assets/img/card6-1200.webp" type="image/webp">
+										<img alt="Image" src="./assets/img/card6.webp">
+									</picture>
+								</div>
+								<div class="dishes__card-title">
+									<p>Breakfast Food</p>
+									<button class="dishes__card-btn button--red">Buy Now</button>
+								</div>
+								<div class="dishes__card-raitings">
+									<div class="dishes__card-stars">
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+										<span class="--icon-star"></span>
+									</div>
+									<div class="dishes__card-price">$230</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<section data-fls-slider="" class="feedback">
+					<div class="feedback__container">
+						<div class="feedback__text">
+							<h2 class="feedback__title title">
+								Customer
+								<span>Feedback</span>
+							</h2>
+							<div class="feedback__slider swiper">
+								<div class="feedback__body swiper-wrapper">
+									<div class="feedback__slide swiper-slide">
+										<div class="feedback__slide-text subtitle">
+											<p>
+												I recently dined at your restaurant and wanted to share my experience. The food was
+                                    absolutely delicious, and I was impressed by the freshness of the ingredients. Each
+                                    dish was bursting with flavor, and the portion sizes were perfect. The service was
+                                    quick and efficient, and the staff was incredibly friendly and welcoming.
+											</p>
+										</div>
+										<div class="feedback__slide-avatar">
+											<div class="feedback__slide-img">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/slide1-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/slide1-1200.webp" type="image/webp">
+													<img alt="Image" src="./assets/img/slide1.webp">
+												</picture>
+											</div>
+											<div class="feedback__slide-caption">
+												<div class="feedback__slide-title">Tayyab Sohail</div>
+												<p>UX/UI Designer</p>
+											</div>
+										</div>
+									</div>
+									<div class="feedback__slide swiper-slide">
+										<div class="feedback__slide-text subtitle">
+											<p>
+												I recently dined at your restaurant and wanted to share my experience. The food was
+                                    absolutely delicious, and I was impressed by the freshness of the ingredients. Each
+                                    dish was bursting with flavor, and the portion sizes were perfect. The service was
+                                    quick and efficient, and the staff was incredibly friendly and welcoming.
+											</p>
+										</div>
+										<div class="feedback__slide-avatar">
+											<div class="feedback__slide-img">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/slide1-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/slide1-1200.webp" type="image/webp">
+													<img alt="Image" src="./assets/img/slide1.webp">
+												</picture>
+											</div>
+											<div class="feedback__slide-caption">
+												<div class="feedback__slide-title">Tayyab Sohail</div>
+												<p>UX/UI Designer</p>
+											</div>
+										</div>
+									</div>
+									<div class="feedback__slide swiper-slide">
+										<div class="feedback__slide-text subtitle">
+											<p>
+												I recently dined at your restaurant and wanted to share my experience. The food was
+                                    absolutely delicious, and I was impressed by the freshness of the ingredients. Each
+                                    dish was bursting with flavor, and the portion sizes were perfect. The service was
+                                    quick and efficient, and the staff was incredibly friendly and welcoming.
+											</p>
+										</div>
+										<div class="feedback__slide-avatar">
+											<div class="feedback__slide-img">
+												<picture>
+													<source media="(max-width: 600px)" srcset="./assets/img/slide1-600.webp" type="image/webp">
+													<source media="(max-width: 1200px)" srcset="./assets/img/slide1-1200.webp" type="image/webp">
+													<img alt="Image" src="./assets/img/slide1.webp">
+												</picture>
+											</div>
+											<div class="feedback__slide-caption">
+												<div class="feedback__slide-title">Tayyab Sohail</div>
+												<p>UX/UI Designer</p>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="feedback__pagination"></div>
+							</div>
+						</div>
+						<div class="feedback__img">
+							<picture>
+								<source media="(max-width: 600px)" srcset="./assets/img/feedback-600.webp" type="image/webp">
+								<source media="(max-width: 1200px)" srcset="./assets/img/feedback-1200.webp" type="image/webp">
+								<img alt="Image" src="./assets/img/feedback.webp">
+							</picture>
+						</div>
+					</div>
+				</section>
+			</main>
+			<footer class="footer" data-fls-footer="">
+				<div class="footer__container">
+					<div class="footer__news">
+						<div class="footer__news-text">
+							<div class="footer__news-title">
+								Join Our
+								<span>Newsletter</span>
+							</div>
+							<div class="footer__news-caption">
+								<p>Be the first to know about our latest updates, exclusive offers, and more.</p>
+							</div>
+						</div>
+						<form action="#" class="footer__news-form">
+							<input type="text" placeholder="Enter your email address" class="footer__news-input">
+							<button type="submit" class="footer__news-button">Subscribe</button>
+						</form>
+					</div>
+					<div class="footer__navigation">
+						<div class="footer__item">
+							<div class="footer__item-title">Product & Service</div>
+							<ul class="footer__item-list">
+								<li>
+									<a href="#" class="footer__link">
+										<span>Products</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Services</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Appliances</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Storage</span>
+										<span class="footer__new">new</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Lifestyle</span>
+										<span class="footer--icon-arrow-top"></span>
+									</a>
+								</li>
+							</ul>
+						</div>
+						<div class="footer__item">
+							<div class="footer__item-title">Shop Now</div>
+							<ul class="footer__item-list">
+								<li>
+									<a href="#" class="footer__link">
+										<span>Offers</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Promos</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Online Shop FAQ</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Business Offer</span>
+										<span class="footer__new">new</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Student Offer</span>
+										<span class="footer--icon-arrow-top"></span>
+									</a>
+								</li>
+							</ul>
+						</div>
+						<div class="footer__item">
+							<div class="footer__item-title">Support</div>
+							<ul class="footer__item-list">
+								<li>
+									<a href="#" class="footer__link">
+										<span>Contact</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Email Support</span>
+										<span class="footer--icon-arrow-top"></span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Live Chat</span>
+										<span class="footer--icon-arrow-top"></span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Phone Support</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Community</span>
+										<span class="footer--icon-arrow-top"></span>
+									</a>
+								</li>
+							</ul>
+						</div>
+						<div class="footer__item">
+							<div class="footer__item-title">Account</div>
+							<ul class="footer__item-list">
+								<li>
+									<a href="#" class="footer__link">
+										<span>My Products</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Orders</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Wishlist</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Service</span>
+										<span class="footer__new">new</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Rewards</span>
+										<span class="footer--icon-arrow-top"></span>
+									</a>
+								</li>
+							</ul>
+						</div>
+						<div class="footer__item">
+							<div class="footer__item-title">About</div>
+							<ul class="footer__item-list">
+								<li>
+									<a href="#" class="footer__link">
+										<span>Company Info</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Brand Guidelines</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Careers</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>Investors</span>
+										<span class="footer__new">new</span>
+									</a>
+								</li>
+								<li>
+									<a href="#" class="footer__link">
+										<span>About Us</span>
+										<span class="footer--icon-arrow-top"></span>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="footer__copyight">
+						<div class="footer__copyight-links">
+							<a href="#" class="footer__copyight-link">English</a>
+							<a href="#" class="footer__copyight-link">Privacy</a>
+							<a href="#" class="footer__copyight-link">Legal</a>
+						</div>
+						<div class="footer__copyight-text">© 2023 Cadet UI. All Rights Reserved.</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
